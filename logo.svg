@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Quân Sư GDQP</title>
+  <desc id="desc">Chữ Q đỏ, trong lòng chữ là đồi xanh, dòng sông và ngôi sao đỏ</desc>
+  <clipPath id="long"><circle cx="250" cy="246" r="142"/></clipPath>
+  <rect width="512" height="512" rx="116" fill="#f6efdc"/>
+  <circle cx="250" cy="246" r="190" fill="#c9211b"/><g clip-path="url(#long)"><path d="M60 60h380v380H60z" fill="#ffe39a"/><path d="M0 338H-30C42 332.6 74.4 248 150 248S258 332.6 330 338H600V600H0Z" fill="#8fcb9c"/><path d="M0 354H118C198 345.6 234 214 318 214S438 345.6 518 354H600V600H0Z" fill="#2c7a43"/><path d="M226 330C262 304 292 292 318 290S378 306 408 330M250 372C282 346 304 338 322 338S372 350 398 372" fill="none" stroke="#8fcb9c" stroke-width="7" stroke-linecap="round" opacity=".55"/><path d="M150 420C160 360 262 352 244 312C234 292 208 290 214 268C222 290 262 292 278 316C304 354 236 372 250 420Z" fill="#a6dbf3"/><path d="M204 120L216.6 152.6L251.6 154.5L224.4 176.6L233.4 210.5L204 191.5L174.6 210.5L183.6 176.6L156.4 154.5L191.4 152.6Z" fill="#c9211b"/></g><path d="M322 318L428 424" fill="none" stroke="#c9211b" stroke-width="54"/>
+</svg>

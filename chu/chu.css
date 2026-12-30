@@ -1,0 +1,7 @@
+/* Phông Be Vietnam Pro cho các trang không dùng style.css. */
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 400; font-display: swap; src: url('bvp-latin-400.woff2') format('woff2'); }
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 400; font-display: swap; src: url('bvp-vietnamese-400.woff2') format('woff2'); unicode-range: U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 500 700; font-display: swap; src: url('bvp-latin-600.woff2') format('woff2'); }
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 500 700; font-display: swap; src: url('bvp-vietnamese-600.woff2') format('woff2'); unicode-range: U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 800; font-display: swap; src: url('bvp-latin-800.woff2') format('woff2'); }
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 800; font-display: swap; src: url('bvp-vietnamese-800.woff2') format('woff2'); unicode-range: U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB; }
